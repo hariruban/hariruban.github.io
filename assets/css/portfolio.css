@@ -102,3 +102,23 @@ body.pointer-active .pointer-glow{opacity:1}
 .button-primary:hover:before{transform:translateX(120%)}
 @media(max-width:650px){.about-section:before{right:-18%;top:18%;width:75vw;height:430px;opacity:.035}.about-section:hover:before{opacity:.075}.about-grid{margin-top:38px}.pointer-glow{display:none}}
 @media(prefers-reduced-motion:reduce){.scroll-progress,.pointer-glow{display:none}.hero-art:after{animation:none}.about-section:before{transition:none}.skill-card,.project-card,.button-primary{transition:none}}
+
+/* Resume-backed service and experience sections */
+.services-section{padding:130px 0 120px;background:linear-gradient(180deg,rgba(16,28,43,.28),rgba(8,13,22,.05))}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:55px}
+.service-card{position:relative;min-height:350px;padding:30px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(20,34,50,.86),rgba(10,18,29,.92));transition:transform .4s var(--motion-ease),border-color .3s,box-shadow .3s}
+.service-card:hover{transform:translateY(-8px);border-color:rgba(97,228,232,.42);box-shadow:0 24px 60px #0004}
+.service-index,.service-note strong{font:11px 'DM Mono',monospace;letter-spacing:.12em;color:var(--cyan)}
+.service-icon{display:grid;place-items:center;width:52px;height:52px;margin:32px 0 22px;border:1px solid rgba(97,228,232,.28);color:var(--cyan);font-size:25px}
+.service-card h3{font-size:20px;line-height:1.35;margin:0 0 14px}
+.service-card p,.service-card li,.service-note p{color:var(--muted);font-size:14px;line-height:1.8}
+.service-card ul{padding-left:18px;margin:18px 0 0}
+.service-card li{padding:3px 0}
+.service-note{display:flex;align-items:center;gap:18px;margin-top:20px;padding:25px 28px;border:1px solid rgba(97,228,232,.22);background:rgba(14,25,39,.75)}
+.service-note>div{flex:1}.service-note p{margin:8px 0 0}
+.service-note .pulse{flex:0 0 8px}
+.timeline-item ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:13px;line-height:1.8}
+.achievements-block{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.achievement-line{display:flex;justify-content:space-between;gap:15px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px}
+.achievement-line span{color:var(--muted);text-align:right}
+@media(max-width:850px){.service-grid{grid-template-columns:1fr}.service-card{min-height:0}.service-note{align-items:flex-start;flex-wrap:wrap}.service-note .button{margin-left:25px}}
