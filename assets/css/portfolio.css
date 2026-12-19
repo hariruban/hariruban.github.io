@@ -192,3 +192,17 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .footer{border-top-color:rgba(130,174,197,.15)}
 @media(max-width:760px){.hero{min-height:auto;padding-top:95px;padding-bottom:85px}.hero h1{font-size:clamp(48px,13vw,78px)}.hero-art{margin-top:30px}.pointer-glow{display:none}.project-card:after{display:none}.reveal{transform:translateY(18px);filter:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none;filter:none}}
+
+/* PENETRATION TESTER IDENTITY + SUBTLE PROFILE HOVER */
+.hero-copy .eyebrow{flex-wrap:wrap}.hero h1{max-width:760px}.hero-lede{max-width:590px}
+.about-section{position:relative;isolation:isolate;overflow:hidden}
+.about-grid{display:block;max-width:960px;margin:68px auto 0;position:relative;z-index:1}
+.about-copy{max-width:900px;position:relative;z-index:2}
+.about-copy h2{font-size:clamp(38px,5.2vw,64px);line-height:1.08;margin-bottom:30px}
+.about-copy>p:not(.eyebrow){font-size:clamp(14px,1.2vw,16px);line-height:2.05;max-width:850px;color:#aab8c8}
+.about-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 34px;max-width:780px}
+.about-section:before{content:"";position:absolute;z-index:0;pointer-events:none;background-image:linear-gradient(90deg,var(--bg) 0%,rgba(8,13,22,.25) 48%,rgba(8,13,22,.12) 100%),url("../images/ruban.jpg");background-size:cover;background-position:center 24%;width:min(34vw,390px);height:470px;right:2%;top:20%;opacity:0;filter:grayscale(1) blur(3px);transform:translateX(24px) scale(.97);mask-image:linear-gradient(90deg,transparent 0%,#000 24%,#000 76%,transparent 100%);transition:opacity .8s ease,filter .8s ease,transform .9s ease}
+.about-section:hover:before,.about-section:focus-within:before{opacity:.18;filter:grayscale(1) blur(0);transform:translateX(0) scale(1)}
+@media(hover:none){.about-section:before{opacity:.065;right:-5%;top:16%;width:52vw;height:340px}}
+@media(max-width:760px){.about-grid{margin-top:42px}.about-copy{max-width:100%}.about-facts{grid-template-columns:1fr;gap:20px}.about-section:before{width:58vw;height:320px;right:-10%;top:12%}.hero h1{font-size:clamp(46px,13vw,72px)}}
+@media(prefers-reduced-motion:reduce){.about-section:before{transition:none}}
