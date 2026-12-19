@@ -70,3 +70,5 @@
   // Tiny staggered entrance for the hero meta labels.
   document.querySelectorAll('.hero-meta span').forEach((item,i)=>item.style.animation='rise-in .7s '+(.62+i*.12)+'s both');
 })();
+// Subtle pointer parallax and reveal polish (disabled for touch / reduced motion)
+(()=>{const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;const fine=window.matchMedia('(pointer:fine)').matches;if(reduce)return;document.querySelectorAll('.skill-card,.service-card,.project-card').forEach(el=>{el.addEventListener('pointermove',e=>{if(!fine)return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(850px) rotateY('+(x*4)+'deg) rotateX('+(-y*4)+'deg) translateY(-4px)'});el.addEventListener('pointerleave',()=>{el.style.transform=''})});})();
