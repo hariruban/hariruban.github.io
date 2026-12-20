@@ -32,3 +32,9 @@ h1{font-size:clamp(53px,7.3vw,91px);line-height:1.02;letter-spacing:-.085em;marg
 @media(max-width:480px){.hero-art{height:270px}.orbit-one{width:245px}.orbit-two{width:275px}.orbit-three{width:300px}.core{width:145px;height:145px}.float-tag{font-size:7px}.hero-actions{align-items:flex-start;flex-direction:column;gap:16px}.hero-meta{gap:12px}.signal-cell strong{font-size:10px}.signal-cell small{font-size:9px}.skill-grid,.project-grid,.about-facts,.form-two{grid-template-columns:1fr}.project-info>p{min-height:0}.globe-frame{padding:11px}#threat-globe-canvas{height:250px}.globe-control-heading{font-size:7px}.lab-footnotes{gap:10px;font-size:7px}.service-note .button{margin-left:0}.index-grid{grid-template-columns:1fr}.report-row{grid-template-columns:1fr;gap:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 @media print{body{background:white!important}.topbar,.resume-actions,.footer,.noise,.scroll-progress{display:none!important}.resume-shell{margin:0 auto;padding:0;max-width:none}.resume-paper{box-shadow:none;border-radius:0;padding:14mm}.resume-paper h1{font-size:25px}body:before{display:none!important}}
+
+/* Personal name inside the animated hero emblem */
+.hero-art .core-inner{gap:7px;white-space:nowrap}
+.hero-art .core-lock{font:700 clamp(10px,1.25vw,14px)/1 var(--mono);letter-spacing:.12em;color:var(--accent);text-shadow:0 0 18px rgba(185,243,107,.22)}
+.hero-art .core-bracket{font-size:34px;line-height:1}
+@media(max-width:600px){.hero-art .core-inner{gap:5px}.hero-art .core-lock{font-size:11px;letter-spacing:.08em}.hero-art .core-bracket{font-size:30px}}
