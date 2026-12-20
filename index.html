@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/portfolio.css">
+  <link rel="stylesheet" href="assets/css/cyberpunk-game.css">
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div><div class="scroll-progress" aria-hidden="true"></div><div class="pointer-glow" aria-hidden="true"></div>
@@ -23,6 +24,7 @@
       <a href="#about">About</a><a href="#security-lab">Lab</a><a href="#field-notes">Field Notes</a><a href="#expertise">Expertise</a><a href="#services">Freelance VAPT</a><a href="#projects">Projects</a><a href="projects.html">Project Lab</a><a href="case-studies.html">Case Studies</a><a href="#journey">Journey</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
     </nav>
   </header>
+  <aside class="game-hud" aria-label="Exploration status"><div class="game-hud-head"><span>NEON // HUD</span><span>3P</span></div><div class="game-hud-status" data-hud-status>ZONE: NEON DISTRICT</div><div class="game-hud-meter" role="progressbar" aria-label="Portfolio zones explored" aria-valuemin="0" aria-valuemax="100"><span></span></div><div class="game-hud-foot"><span>SECTORS VISITED</span><b data-sector-count>00 / 00</b></div></aside>
 
   <main>
     <section class="hero section-wrap" id="home">
@@ -42,6 +44,7 @@
     </section>
 
 
+    <nav class="mission-dock section-wrap" aria-label="Quick mission navigation"><span class="mission-dock-label">QUICK DEPLOY // SELECT A ZONE</span><a href="#about">PLAYER</a><a href="#expertise">SKILL TREE</a><a href="#projects">MISSIONS</a><a href="#journey">TIMELINE</a><a href="#contact">COMMS</a></nav>
     <section class="signal-strip section-wrap" aria-label="Portfolio focus areas">
       <div class="signal-cell"><span class="signal-index">01 / CORE</span><strong>Penetration Testing</strong><small>WAPT · VAPT · API Security</small></div>
       <div class="signal-cell"><span class="signal-index">02 / BUILD</span><strong>Security Engineering</strong><small>Python · Automation · AI × Security</small></div>
@@ -137,5 +140,6 @@
 </main>
   <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">H<span>.</span></span><span>HARIRUBAN</span></a><p>Designed with curiosity. Built with intent.</p><span class="copyright">© <span id="year"></span> HARIRUBAN</span></footer>
   <script src="assets/js/portfolio.js"></script>
+  <script src="assets/js/game-navigation.js"></script>
 </body>
 </html>
